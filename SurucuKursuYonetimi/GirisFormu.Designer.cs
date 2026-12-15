@@ -30,8 +30,8 @@
         {
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.txtKullaniciAdi = new System.Windows.Forms.TextBox();
+            this.txtSifre = new System.Windows.Forms.TextBox();
             this.button1 = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
             this.SuspendLayout();
@@ -54,19 +54,20 @@
             this.label2.TabIndex = 1;
             this.label2.Text = "Şifre";
             // 
-            // textBox1
+            // txtKullaniciAdi
             // 
-            this.textBox1.Location = new System.Drawing.Point(239, 130);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(187, 22);
-            this.textBox1.TabIndex = 2;
+            this.txtKullaniciAdi.Location = new System.Drawing.Point(239, 130);
+            this.txtKullaniciAdi.Name = "txtKullaniciAdi";
+            this.txtKullaniciAdi.Size = new System.Drawing.Size(187, 22);
+            this.txtKullaniciAdi.TabIndex = 2;
             // 
-            // textBox2
+            // txtSifre
             // 
-            this.textBox2.Location = new System.Drawing.Point(239, 179);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(187, 22);
-            this.textBox2.TabIndex = 3;
+            this.txtSifre.Location = new System.Drawing.Point(239, 179);
+            this.txtSifre.Name = "txtSifre";
+            this.txtSifre.PasswordChar = '*';
+            this.txtSifre.Size = new System.Drawing.Size(187, 22);
+            this.txtSifre.TabIndex = 3;
             // 
             // button1
             // 
@@ -96,12 +97,13 @@
             this.ClientSize = new System.Drawing.Size(592, 366);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.button1);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtSifre);
+            this.Controls.Add(this.txtKullaniciAdi);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Name = "GirisFormu";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.GirisFormu_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -111,8 +113,8 @@
 
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.TextBox txtKullaniciAdi;
+        private System.Windows.Forms.TextBox txtSifre;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Label label3;
     }

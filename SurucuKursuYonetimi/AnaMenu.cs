@@ -7,14 +7,21 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Configuration;
+using System.Data.SqlClient;
+using System.Threading;
 
 namespace SurucuKursuYonetimi
 {
     public partial class AnaMenu : Form
     {
+        private string connectionString;
         public AnaMenu()
         {
             InitializeComponent();
+            connectionString = ConfigurationManager.ConnectionStrings["SurucuKursuDBConnectionString"].ConnectionString;
+            formGetir(new AnaSayfa());
+            button4.Select();
         }
 
         private void menuStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
@@ -29,7 +36,9 @@ namespace SurucuKursuYonetimi
 
         private void button8_Click(object sender, EventArgs e)
         {
-
+            this.Hide();
+            GirisFormu form1 = new GirisFormu();
+            form1.Show();
         }
 
         private void button4_Click(object sender, EventArgs e)
@@ -76,6 +85,11 @@ namespace SurucuKursuYonetimi
         private void button9_Click(object sender, EventArgs e)
         {
             formGetir(new Sonuclar());
+        }
+
+        private void pnlContent_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

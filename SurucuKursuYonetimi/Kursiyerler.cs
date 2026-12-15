@@ -16,5 +16,10 @@ namespace SurucuKursuYonetimi
         {
             InitializeComponent();
         }
+
+        private void Kursiyerler_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
