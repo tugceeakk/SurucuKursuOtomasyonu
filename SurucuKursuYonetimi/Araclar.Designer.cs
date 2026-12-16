@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
+            this.txt_plaka = new System.Windows.Forms.TextBox();
+            this.txt_marka = new System.Windows.Forms.TextBox();
+            this.txt_muayene = new System.Windows.Forms.TextBox();
+            this.combo_vites = new System.Windows.Forms.ComboBox();
+            this.combo_sinif = new System.Windows.Forms.ComboBox();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -43,46 +43,51 @@
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
-            // textBox1
+            // txt_plaka
             // 
-            this.textBox1.Location = new System.Drawing.Point(316, 20);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 22);
-            this.textBox1.TabIndex = 0;
+            this.txt_plaka.Location = new System.Drawing.Point(316, 20);
+            this.txt_plaka.Name = "txt_plaka";
+            this.txt_plaka.Size = new System.Drawing.Size(100, 22);
+            this.txt_plaka.TabIndex = 0;
+            this.txt_plaka.TextChanged += new System.EventHandler(this.txt_plaka_TextChanged);
             // 
-            // textBox2
+            // txt_marka
             // 
-            this.textBox2.Location = new System.Drawing.Point(316, 66);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(100, 22);
-            this.textBox2.TabIndex = 1;
+            this.txt_marka.Location = new System.Drawing.Point(316, 66);
+            this.txt_marka.Name = "txt_marka";
+            this.txt_marka.Size = new System.Drawing.Size(100, 22);
+            this.txt_marka.TabIndex = 1;
+            this.txt_marka.TextChanged += new System.EventHandler(this.txt_marka_TextChanged);
             // 
-            // textBox3
+            // txt_muayene
             // 
-            this.textBox3.Location = new System.Drawing.Point(316, 211);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(100, 22);
-            this.textBox3.TabIndex = 2;
+            this.txt_muayene.Location = new System.Drawing.Point(316, 211);
+            this.txt_muayene.Name = "txt_muayene";
+            this.txt_muayene.Size = new System.Drawing.Size(100, 22);
+            this.txt_muayene.TabIndex = 2;
+            this.txt_muayene.TextChanged += new System.EventHandler(this.txt_muayene_TextChanged);
             // 
-            // comboBox1
+            // combo_vites
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Items.AddRange(new object[] {
+            this.combo_vites.FormattingEnabled = true;
+            this.combo_vites.Items.AddRange(new object[] {
             "Otomatik",
             "Yarı otomatik",
             "Manuel"});
-            this.comboBox1.Location = new System.Drawing.Point(316, 110);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(121, 24);
-            this.comboBox1.TabIndex = 3;
+            this.combo_vites.Location = new System.Drawing.Point(316, 110);
+            this.combo_vites.Name = "combo_vites";
+            this.combo_vites.Size = new System.Drawing.Size(121, 24);
+            this.combo_vites.TabIndex = 3;
+            this.combo_vites.SelectedIndexChanged += new System.EventHandler(this.combo_vites_SelectedIndexChanged);
             // 
-            // comboBox2
+            // combo_sinif
             // 
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(316, 159);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(121, 24);
-            this.comboBox2.TabIndex = 4;
+            this.combo_sinif.FormattingEnabled = true;
+            this.combo_sinif.Location = new System.Drawing.Point(316, 159);
+            this.combo_sinif.Name = "combo_sinif";
+            this.combo_sinif.Size = new System.Drawing.Size(121, 24);
+            this.combo_sinif.TabIndex = 4;
+            this.combo_sinif.SelectedIndexChanged += new System.EventHandler(this.combo_sinif_SelectedIndexChanged);
             // 
             // label1
             // 
@@ -92,6 +97,7 @@
             this.label1.Size = new System.Drawing.Size(42, 16);
             this.label1.TabIndex = 5;
             this.label1.Text = "Plaka";
+            this.label1.Click += new System.EventHandler(this.label1_Click_1);
             // 
             // label2
             // 
@@ -138,9 +144,11 @@
             this.button1.TabIndex = 10;
             this.button1.Text = "Ekle";
             this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // dataGridView1
             // 
+            this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridView1.Location = new System.Drawing.Point(-7, 288);
             this.dataGridView1.Name = "dataGridView1";
@@ -161,11 +169,11 @@
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.comboBox2);
-            this.Controls.Add(this.comboBox1);
-            this.Controls.Add(this.textBox3);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.combo_sinif);
+            this.Controls.Add(this.combo_vites);
+            this.Controls.Add(this.txt_muayene);
+            this.Controls.Add(this.txt_marka);
+            this.Controls.Add(this.txt_plaka);
             this.Name = "Araclar";
             this.Text = "Araclar";
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
@@ -176,11 +184,11 @@
 
         #endregion
 
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.ComboBox comboBox2;
+        private System.Windows.Forms.TextBox txt_plaka;
+        private System.Windows.Forms.TextBox txt_marka;
+        private System.Windows.Forms.TextBox txt_muayene;
+        private System.Windows.Forms.ComboBox combo_vites;
+        private System.Windows.Forms.ComboBox combo_sinif;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;

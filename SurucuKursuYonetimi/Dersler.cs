@@ -21,5 +21,25 @@ namespace SurucuKursuYonetimi
         {
 
         }
+
+        private void combo_kayit_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void combo_egitmen_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void combo_arac_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txt_tarih_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

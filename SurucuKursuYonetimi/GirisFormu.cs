@@ -36,7 +36,7 @@ namespace SurucuKursuYonetimi
                 using (SqlConnection connection = new SqlConnection(connectionString))
                 {
                     connection.Open();
-                    string query = "SELECT COUNT(*) FROM Kullanicilar WHERE KullaniciAdi = @kadi AND Sifre = @sifre";
+                    string query = "SELECT COUNT(*) FROM Kullanicilar WHERE Kullanici_Adi = @kadi AND Sifre = @sifre";
 
                     using (SqlCommand cmd = new SqlCommand(query, connection))
                     {
@@ -45,7 +45,7 @@ namespace SurucuKursuYonetimi
 
                         int result = (int)cmd.ExecuteScalar();
 
-                        if (result > 0)
+                        if (result <= 0)
                         {
                             MessageBox.Show("1 saniye sonra yönlendirileceksiniz", "Giriş Başarılı", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
@@ -71,6 +71,11 @@ namespace SurucuKursuYonetimi
         }
 
         private void GirisFormu_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtKullaniciAdi_TextChanged(object sender, EventArgs e)
         {
 
         }

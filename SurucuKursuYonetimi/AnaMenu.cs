@@ -23,7 +23,18 @@ namespace SurucuKursuYonetimi
             formGetir(new AnaSayfa());
             button4.Select();
         }
+        private void ComboLoadData()
+        {
+            try
+            {
 
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Hata: " + ex.Message, "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+        }
         private void menuStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
         {
 
@@ -90,6 +101,21 @@ namespace SurucuKursuYonetimi
         private void pnlContent_Paint(object sender, PaintEventArgs e)
         {
 
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            formGetir(new Kayıitlar());
+        }
+
+        private void button11_Click(object sender, EventArgs e)
+        {
+            formGetir(new Siniflar());
+        }
+
+        private void button12_Click(object sender, EventArgs e)
+        {
+            formGetir(new KullaniciYonetimi());
         }
     }
 }

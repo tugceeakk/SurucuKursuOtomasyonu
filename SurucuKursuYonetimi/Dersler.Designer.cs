@@ -33,20 +33,21 @@
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
-            this.comboBox3 = new System.Windows.Forms.ComboBox();
+            this.txt_tarih = new System.Windows.Forms.TextBox();
+            this.txt_bassaat = new System.Windows.Forms.TextBox();
+            this.combo_kayit = new System.Windows.Forms.ComboBox();
+            this.combo_egitmen = new System.Windows.Forms.ComboBox();
+            this.combo_arac = new System.Windows.Forms.ComboBox();
             this.label5 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txt_bitsaaat = new System.Windows.Forms.TextBox();
             this.button1 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
             // dataGridView1
             // 
+            this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridView1.Location = new System.Drawing.Point(-2, 299);
             this.dataGridView1.Name = "dataGridView1";
@@ -91,43 +92,47 @@
             this.label4.TabIndex = 4;
             this.label4.Text = "Tarih";
             // 
-            // textBox3
+            // txt_tarih
             // 
-            this.textBox3.Location = new System.Drawing.Point(339, 124);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(100, 22);
-            this.textBox3.TabIndex = 7;
+            this.txt_tarih.Location = new System.Drawing.Point(339, 124);
+            this.txt_tarih.Name = "txt_tarih";
+            this.txt_tarih.Size = new System.Drawing.Size(100, 22);
+            this.txt_tarih.TabIndex = 7;
+            this.txt_tarih.TextChanged += new System.EventHandler(this.txt_tarih_TextChanged);
             // 
-            // textBox4
+            // txt_bassaat
             // 
-            this.textBox4.Location = new System.Drawing.Point(339, 168);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(100, 22);
-            this.textBox4.TabIndex = 8;
+            this.txt_bassaat.Location = new System.Drawing.Point(339, 168);
+            this.txt_bassaat.Name = "txt_bassaat";
+            this.txt_bassaat.Size = new System.Drawing.Size(100, 22);
+            this.txt_bassaat.TabIndex = 8;
             // 
-            // comboBox1
+            // combo_kayit
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(339, 12);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(121, 24);
-            this.comboBox1.TabIndex = 9;
+            this.combo_kayit.FormattingEnabled = true;
+            this.combo_kayit.Location = new System.Drawing.Point(339, 12);
+            this.combo_kayit.Name = "combo_kayit";
+            this.combo_kayit.Size = new System.Drawing.Size(121, 24);
+            this.combo_kayit.TabIndex = 9;
+            this.combo_kayit.SelectedIndexChanged += new System.EventHandler(this.combo_kayit_SelectedIndexChanged);
             // 
-            // comboBox2
+            // combo_egitmen
             // 
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(339, 42);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(121, 24);
-            this.comboBox2.TabIndex = 10;
+            this.combo_egitmen.FormattingEnabled = true;
+            this.combo_egitmen.Location = new System.Drawing.Point(339, 42);
+            this.combo_egitmen.Name = "combo_egitmen";
+            this.combo_egitmen.Size = new System.Drawing.Size(121, 24);
+            this.combo_egitmen.TabIndex = 10;
+            this.combo_egitmen.SelectedIndexChanged += new System.EventHandler(this.combo_egitmen_SelectedIndexChanged);
             // 
-            // comboBox3
+            // combo_arac
             // 
-            this.comboBox3.FormattingEnabled = true;
-            this.comboBox3.Location = new System.Drawing.Point(339, 87);
-            this.comboBox3.Name = "comboBox3";
-            this.comboBox3.Size = new System.Drawing.Size(121, 24);
-            this.comboBox3.TabIndex = 11;
+            this.combo_arac.FormattingEnabled = true;
+            this.combo_arac.Location = new System.Drawing.Point(339, 87);
+            this.combo_arac.Name = "combo_arac";
+            this.combo_arac.Size = new System.Drawing.Size(121, 24);
+            this.combo_arac.TabIndex = 11;
+            this.combo_arac.SelectedIndexChanged += new System.EventHandler(this.combo_arac_SelectedIndexChanged);
             // 
             // label5
             // 
@@ -147,12 +152,12 @@
             this.label6.TabIndex = 13;
             this.label6.Text = "Bitiş Saati";
             // 
-            // textBox1
+            // txt_bitsaaat
             // 
-            this.textBox1.Location = new System.Drawing.Point(339, 209);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 22);
-            this.textBox1.TabIndex = 15;
+            this.txt_bitsaaat.Location = new System.Drawing.Point(339, 209);
+            this.txt_bitsaaat.Name = "txt_bitsaaat";
+            this.txt_bitsaaat.Size = new System.Drawing.Size(100, 22);
+            this.txt_bitsaaat.TabIndex = 15;
             // 
             // button1
             // 
@@ -169,14 +174,14 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.button1);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txt_bitsaaat);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
-            this.Controls.Add(this.comboBox3);
-            this.Controls.Add(this.comboBox2);
-            this.Controls.Add(this.comboBox1);
-            this.Controls.Add(this.textBox4);
-            this.Controls.Add(this.textBox3);
+            this.Controls.Add(this.combo_arac);
+            this.Controls.Add(this.combo_egitmen);
+            this.Controls.Add(this.combo_kayit);
+            this.Controls.Add(this.txt_bassaat);
+            this.Controls.Add(this.txt_tarih);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
@@ -197,14 +202,14 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox4;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.ComboBox comboBox2;
-        private System.Windows.Forms.ComboBox comboBox3;
+        private System.Windows.Forms.TextBox txt_tarih;
+        private System.Windows.Forms.TextBox txt_bassaat;
+        private System.Windows.Forms.ComboBox combo_kayit;
+        private System.Windows.Forms.ComboBox combo_egitmen;
+        private System.Windows.Forms.ComboBox combo_arac;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txt_bitsaaat;
         private System.Windows.Forms.Button button1;
     }
 }

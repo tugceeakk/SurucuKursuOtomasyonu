@@ -39,12 +39,18 @@
             this.button5 = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
             this.pnlContent = new System.Windows.Forms.Panel();
+            this.button10 = new System.Windows.Forms.Button();
+            this.button11 = new System.Windows.Forms.Button();
+            this.button12 = new System.Windows.Forms.Button();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // panel1
             // 
+            this.panel1.Controls.Add(this.button12);
+            this.panel1.Controls.Add(this.button11);
             this.panel1.Controls.Add(this.button9);
+            this.panel1.Controls.Add(this.button10);
             this.panel1.Controls.Add(this.button8);
             this.panel1.Controls.Add(this.button7);
             this.panel1.Controls.Add(this.button1);
@@ -56,12 +62,12 @@
             this.panel1.Dock = System.Windows.Forms.DockStyle.Left;
             this.panel1.Location = new System.Drawing.Point(0, 0);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(149, 473);
+            this.panel1.Size = new System.Drawing.Size(149, 614);
             this.panel1.TabIndex = 0;
             // 
             // button9
             // 
-            this.button9.Location = new System.Drawing.Point(0, 364);
+            this.button9.Location = new System.Drawing.Point(0, 359);
             this.button9.Name = "button9";
             this.button9.Size = new System.Drawing.Size(146, 44);
             this.button9.TabIndex = 8;
@@ -73,7 +79,7 @@
             // 
             this.button8.BackColor = System.Drawing.Color.LightCoral;
             this.button8.FlatStyle = System.Windows.Forms.FlatStyle.System;
-            this.button8.Location = new System.Drawing.Point(-1, 414);
+            this.button8.Location = new System.Drawing.Point(2, 560);
             this.button8.Name = "button8";
             this.button8.Size = new System.Drawing.Size(147, 51);
             this.button8.TabIndex = 7;
@@ -157,15 +163,45 @@
             this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlContent.Location = new System.Drawing.Point(149, 0);
             this.pnlContent.Name = "pnlContent";
-            this.pnlContent.Size = new System.Drawing.Size(857, 473);
+            this.pnlContent.Size = new System.Drawing.Size(872, 614);
             this.pnlContent.TabIndex = 1;
             this.pnlContent.Paint += new System.Windows.Forms.PaintEventHandler(this.pnlContent_Paint);
+            // 
+            // button10
+            // 
+            this.button10.Location = new System.Drawing.Point(1, 409);
+            this.button10.Name = "button10";
+            this.button10.Size = new System.Drawing.Size(149, 43);
+            this.button10.TabIndex = 0;
+            this.button10.Text = "Kayıtlar";
+            this.button10.UseVisualStyleBackColor = true;
+            this.button10.Click += new System.EventHandler(this.button10_Click);
+            // 
+            // button11
+            // 
+            this.button11.Location = new System.Drawing.Point(0, 458);
+            this.button11.Name = "button11";
+            this.button11.Size = new System.Drawing.Size(148, 47);
+            this.button11.TabIndex = 1;
+            this.button11.Text = "Sınıflar";
+            this.button11.UseVisualStyleBackColor = true;
+            this.button11.Click += new System.EventHandler(this.button11_Click);
+            // 
+            // button12
+            // 
+            this.button12.Location = new System.Drawing.Point(0, 511);
+            this.button12.Name = "button12";
+            this.button12.Size = new System.Drawing.Size(150, 43);
+            this.button12.TabIndex = 0;
+            this.button12.Text = "Kullanıcı Yönetimi";
+            this.button12.UseVisualStyleBackColor = true;
+            this.button12.Click += new System.EventHandler(this.button12_Click);
             // 
             // AnaMenu
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1006, 473);
+            this.ClientSize = new System.Drawing.Size(1021, 614);
             this.Controls.Add(this.pnlContent);
             this.Controls.Add(this.panel1);
             this.Name = "AnaMenu";
@@ -190,5 +226,8 @@
         private System.Windows.Forms.Button button8;
         private System.Windows.Forms.Button button9;
         private System.Windows.Forms.Panel pnlContent;
+        private System.Windows.Forms.Button button12;
+        private System.Windows.Forms.Button button11;
+        private System.Windows.Forms.Button button10;
     }
 }

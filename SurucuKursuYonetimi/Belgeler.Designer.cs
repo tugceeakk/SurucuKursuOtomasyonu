@@ -32,15 +32,16 @@
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.combo_kursiyer = new System.Windows.Forms.ComboBox();
+            this.combo_belgeturu = new System.Windows.Forms.ComboBox();
+            this.txt_dosyayol = new System.Windows.Forms.TextBox();
             this.button1 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
             // dataGridView1
             // 
+            this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridView1.Location = new System.Drawing.Point(-1, 299);
             this.dataGridView1.Name = "dataGridView1";
@@ -76,28 +77,29 @@
             this.label3.TabIndex = 3;
             this.label3.Text = "Dosya Yolu";
             // 
-            // comboBox1
+            // combo_kursiyer
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(282, 62);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(121, 24);
-            this.comboBox1.TabIndex = 5;
+            this.combo_kursiyer.FormattingEnabled = true;
+            this.combo_kursiyer.Location = new System.Drawing.Point(282, 62);
+            this.combo_kursiyer.Name = "combo_kursiyer";
+            this.combo_kursiyer.Size = new System.Drawing.Size(121, 24);
+            this.combo_kursiyer.TabIndex = 5;
             // 
-            // comboBox2
+            // combo_belgeturu
             // 
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(282, 107);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(121, 24);
-            this.comboBox2.TabIndex = 6;
+            this.combo_belgeturu.FormattingEnabled = true;
+            this.combo_belgeturu.Location = new System.Drawing.Point(282, 107);
+            this.combo_belgeturu.Name = "combo_belgeturu";
+            this.combo_belgeturu.Size = new System.Drawing.Size(121, 24);
+            this.combo_belgeturu.TabIndex = 6;
             // 
-            // textBox1
+            // txt_dosyayol
             // 
-            this.textBox1.Location = new System.Drawing.Point(282, 142);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 22);
-            this.textBox1.TabIndex = 7;
+            this.txt_dosyayol.Location = new System.Drawing.Point(282, 142);
+            this.txt_dosyayol.Name = "txt_dosyayol";
+            this.txt_dosyayol.Size = new System.Drawing.Size(100, 22);
+            this.txt_dosyayol.TabIndex = 7;
+            this.txt_dosyayol.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // button1
             // 
@@ -114,9 +116,9 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.button1);
-            this.Controls.Add(this.textBox1);
-            this.Controls.Add(this.comboBox2);
-            this.Controls.Add(this.comboBox1);
+            this.Controls.Add(this.txt_dosyayol);
+            this.Controls.Add(this.combo_belgeturu);
+            this.Controls.Add(this.combo_kursiyer);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
@@ -135,9 +137,9 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.ComboBox comboBox2;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.ComboBox combo_kursiyer;
+        private System.Windows.Forms.ComboBox combo_belgeturu;
+        private System.Windows.Forms.TextBox txt_dosyayol;
         private System.Windows.Forms.Button button1;
     }
 }

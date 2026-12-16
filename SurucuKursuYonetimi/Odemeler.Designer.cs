@@ -34,15 +34,16 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
+            this.combo_kayıt = new System.Windows.Forms.ComboBox();
+            this.txt_tutar = new System.Windows.Forms.TextBox();
+            this.txt_odemetarih = new System.Windows.Forms.TextBox();
+            this.combo_odemetur = new System.Windows.Forms.ComboBox();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
             // dataGridView1
             // 
+            this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridView1.Location = new System.Drawing.Point(-2, 300);
             this.dataGridView1.Name = "dataGridView1";
@@ -96,45 +97,45 @@
             this.button1.Text = "Ekle";
             this.button1.UseVisualStyleBackColor = true;
             // 
-            // comboBox1
+            // combo_kayıt
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(395, 37);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(121, 24);
-            this.comboBox1.TabIndex = 6;
+            this.combo_kayıt.FormattingEnabled = true;
+            this.combo_kayıt.Location = new System.Drawing.Point(395, 37);
+            this.combo_kayıt.Name = "combo_kayıt";
+            this.combo_kayıt.Size = new System.Drawing.Size(121, 24);
+            this.combo_kayıt.TabIndex = 6;
             // 
-            // textBox1
+            // txt_tutar
             // 
-            this.textBox1.Location = new System.Drawing.Point(395, 85);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 22);
-            this.textBox1.TabIndex = 7;
+            this.txt_tutar.Location = new System.Drawing.Point(395, 85);
+            this.txt_tutar.Name = "txt_tutar";
+            this.txt_tutar.Size = new System.Drawing.Size(100, 22);
+            this.txt_tutar.TabIndex = 7;
             // 
-            // textBox2
+            // txt_odemetarih
             // 
-            this.textBox2.Location = new System.Drawing.Point(395, 125);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(100, 22);
-            this.textBox2.TabIndex = 8;
+            this.txt_odemetarih.Location = new System.Drawing.Point(395, 125);
+            this.txt_odemetarih.Name = "txt_odemetarih";
+            this.txt_odemetarih.Size = new System.Drawing.Size(100, 22);
+            this.txt_odemetarih.TabIndex = 8;
             // 
-            // comboBox2
+            // combo_odemetur
             // 
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(395, 169);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(121, 24);
-            this.comboBox2.TabIndex = 9;
+            this.combo_odemetur.FormattingEnabled = true;
+            this.combo_odemetur.Location = new System.Drawing.Point(395, 169);
+            this.combo_odemetur.Name = "combo_odemetur";
+            this.combo_odemetur.Size = new System.Drawing.Size(121, 24);
+            this.combo_odemetur.TabIndex = 9;
             // 
             // Odemeler
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.comboBox2);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
-            this.Controls.Add(this.comboBox1);
+            this.Controls.Add(this.combo_odemetur);
+            this.Controls.Add(this.txt_odemetarih);
+            this.Controls.Add(this.txt_tutar);
+            this.Controls.Add(this.combo_kayıt);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
@@ -157,9 +158,9 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.ComboBox comboBox2;
+        private System.Windows.Forms.ComboBox combo_kayıt;
+        private System.Windows.Forms.TextBox txt_tutar;
+        private System.Windows.Forms.TextBox txt_odemetarih;
+        private System.Windows.Forms.ComboBox combo_odemetur;
     }
 }
